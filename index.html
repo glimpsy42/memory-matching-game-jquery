@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Matching Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <div id="gameHeader">
+        <h2>Memory Matching Game</h2>
+        <p>Moves: <span id="moves">0</span></p>
+        <p>Time: <span id="timer">0</span> seconds</p>
+    </div>
+
+    <div id="gameBoard" style="width:400px; display:flex; flex-wrap:wrap;"></div>
+
+    <div id="winMessage" style="display:none;">
+        <h2>🎉 You Win! 🎉</h2>
+        <button id="restartBtn">Play Again</button>
+    </div>
+
+    <audio id="matchSound" src="match.wav"></audio>
+    <audio id="wrongSound" src="wrong.wav"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #1a1a2e;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+#gameHeader h2 {
+    margin-bottom: 5px;
+}
+
+#gameHeader p {
+    margin: 3px;
+    font-size: 16px;
+}
+
+#gameBoard {
+    margin: 20px auto;
+}
+
+.card {
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 8px;
+    user-select: none;
+}
+
+.card.flipped {
+    background-color: #fff;
+    color: #333;
+}
+
+.card.matched {
+    background-color: #4caf50;
+    color: #fff;
+    cursor: default;
+}
+
+#winMessage {
+    margin-top: 20px;
+}
+
+#winMessage h2 {
+    font-size: 32px;
+    color: #ffd700;
+}
+
+#restartBtn {
+    padding: 10px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #ffd700;
+    color: #333;
+    margin-top: 10px;
+}
+
+#restartBtn:hover {
+    background-color: #ffec3d;
+}
